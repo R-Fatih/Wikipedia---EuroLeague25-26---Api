@@ -1,0 +1,222 @@
+[
+  {
+    "code": "IST",
+    "name": "Anadolu Efes Istanbul",
+    "abbreviatedName": "Anadolu Efes",
+    "tvCode": "EFS",
+    "countryCode": "TUR",
+    "wikiName": "Anadolu Efes SK|Anadolu Efes",
+    "wikiShort": "AEF",
+    "city": "ISTANBUL",
+    "wikiNameEN": "Anadolu Efes S.K.|Anadolu Efes"
+  },
+  {
+    "code": "MCO",
+    "name": "AS Monaco",
+    "abbreviatedName": "Monaco",
+    "tvCode": "ASM",
+    "countryCode": "MON",
+    "wikiName": "AS Monaco BC|Monaco",
+    "wikiShort": "MON",
+    "city": "Monaco",
+    "wikiNameEN": "AS Monaco Basket|Monaco"
+  },
+  {
+    "code": "BAS",
+    "name": "Baskonia Vitoria-Gasteiz",
+    "abbreviatedName": "Baskonia",
+    "tvCode": "BKN",
+    "countryCode": "ESP",
+    "wikiName": "Saski Baskonia",
+    "wikiShort": "BAS",
+    "city": "VITORIA-GASTEIZ",
+    "wikiNameEN": "Saski Baskonia|Baskonia"
+  },
+  {
+    "code": "RED",
+    "name": "Crvena Zvezda Meridianbet Belgrade",
+    "abbreviatedName": "Crvena Zvezda",
+    "tvCode": "CZV",
+    "countryCode": "SRB",
+    "wikiName": "KK Crvena zvezda|Crvena zvezda",
+    "wikiShort": "CRV",
+    "city": "BELGRADE",
+    "wikiNameEN": "KK Crvena zvezda|Crvena zvezda Meridianbet"
+  },
+  {
+    "code": "DUB",
+    "name": "Dubai Basketball",
+    "abbreviatedName": "Dubai",
+    "tvCode": "DUB",
+    "countryCode": "UAE",
+    "wikiName": "Dubai Basketball",
+    "wikiShort": "DUB",
+    "city": "",
+    "wikiNameEN": "Dubai Basketball"
+  },
+  {
+    "code": "MIL",
+    "name": "EA7 Emporio Armani Milan",
+    "abbreviatedName": "Milan",
+    "tvCode": "EA7",
+    "countryCode": "ITA",
+    "wikiName": "Olimpia Milano",
+    "wikiShort": "MIL",
+    "city": "MILAN",
+    "wikiNameEN": "EA7 Emporio Armani Milan|EA7 Emporio Armani Milan"
+  },
+  {
+    "code": "BAR",
+    "name": "FC Barcelona",
+    "abbreviatedName": "Barcelona",
+    "tvCode": "BAR",
+    "countryCode": "ESP",
+    "wikiName": "Barcelona (basketbol takımı)|Barcelona",
+    "wikiShort": "BAR",
+    "city": "BARCELONA",
+    "wikiNameEN": "FC Barcelona"
+  },
+  {
+    "code": "MUN",
+    "name": "FC Bayern Munich",
+    "abbreviatedName": "Bayern",
+    "tvCode": "BAY",
+    "countryCode": "GER",
+    "wikiName": "Bayern München (basketbol takımı)|Bayern Münih",
+    "wikiShort": "BAY",
+    "city": "Munich",
+    "wikiNameEN": "FC Bayern Munich"
+  },
+  {
+    "code": "ULK",
+    "name": "Fenerbahce Beko Istanbul",
+    "abbreviatedName": "Fenerbahce",
+    "tvCode": "FBB",
+    "countryCode": "TUR",
+    "wikiName": "Fenerbahçe (basketbol takımı)|Fenerbahçe",
+    "wikiShort": "FEN",
+    "city": "ISTANBUL",
+    "wikiNameEN": "Fenerbahçe Basketball|Fenerbahçe Beko"
+  },
+  {
+    "code": "HTA",
+    "name": "Hapoel IBI Tel Aviv",
+    "abbreviatedName": "Hapoel Tel Aviv",
+    "tvCode": "HTA",
+    "countryCode": "ISR",
+    "wikiName": "Hapoel Tel Aviv (basketbol takımı)|Hapoel Tel Aviv",
+    "wikiShort": "HAP",
+    "city": "Tel Aviv",
+    "wikiNameEN": "Hapoel IBI Tel Aviv"
+  },
+  {
+    "code": "ASV",
+    "name": "LDLC ASVEL Villeurbanne",
+    "abbreviatedName": "ASVEL",
+    "tvCode": "ASV",
+    "countryCode": "FRA",
+    "wikiName": "ASVEL Basket|ASVEL",
+    "wikiShort": "ASV",
+    "city": "LYON",
+    "wikiNameEN": "LDLC ASVEL Villeurbanne"
+  },
+  {
+    "code": "TEL",
+    "name": "Maccabi Rapyd Tel Aviv",
+    "abbreviatedName": "Maccabi",
+    "tvCode": "MTA",
+    "countryCode": "ISR",
+    "wikiName": "Makkabi Tel Aviv (basketbol takımı)|Makkabi Tel Aviv",
+    "wikiShort": "MAC",
+    "city": "TEL AVIV",
+    "wikiNameEN": "Maccabi Rapyd Tel Aviv"
+  },
+  {
+    "code": "OLY",
+    "name": "Olympiacos Piraeus",
+    "abbreviatedName": "Olympiacos",
+    "tvCode": "OLY",
+    "countryCode": "GRE",
+    "wikiName": "Olimpiakos (basketbol takımı)|Olimpiakos",
+    "wikiShort": "OLY",
+    "city": "PIRAEUS",
+    "wikiNameEN": "Olympiacos Piraeus"
+  },
+  {
+    "code": "PAN",
+    "name": "Panathinaikos AKTOR Athens",
+    "abbreviatedName": "Panathinaikos",
+    "tvCode": "PAO",
+    "countryCode": "GRE",
+    "wikiName": "Panathinaikos (basketbol takımı)|Panathinaikos",
+    "wikiShort": "PAN",
+    "city": "ATHENS",
+    "wikiNameEN": "Panathinaikos AKTOR Athens"
+  },
+  {
+    "code": "PRS",
+    "name": "Paris Basketball",
+    "abbreviatedName": "Paris",
+    "tvCode": "PBB",
+    "countryCode": "FRA",
+    "wikiName": "Paris Basketball",
+    "wikiShort": "PAB",
+    "city": "Paris",
+    "wikiNameEN": "Paris Basketball"
+  },
+  {
+    "code": "PAR",
+    "name": "Partizan Mozzart Bet Belgrade",
+    "abbreviatedName": "Partizan",
+    "tvCode": "PAR",
+    "countryCode": "SRB",
+    "wikiName": "KK Partizan|Partizan",
+    "wikiShort": "PAR",
+    "city": "BELGRADE",
+    "wikiNameEN": "KK Partizan|Partizan Mozzart Bet"
+  },
+  {
+    "code": "MAD",
+    "name": "Real Madrid",
+    "abbreviatedName": "Real",
+    "tvCode": "RMB",
+    "countryCode": "ESP",
+    "wikiName": "Real Madrid (basketbol takımı)|Real Madrid",
+    "wikiShort": "RMA",
+    "city": "MADRID",
+    "wikiNameEN": "Real Madrid"
+  },
+  {
+    "code": "PAM",
+    "name": "Valencia Basket",
+    "abbreviatedName": "Valencia",
+    "tvCode": "VBC",
+    "countryCode": "ESP",
+    "wikiName": "Valencia BC|Valencia",
+    "wikiShort": "VAL",
+    "city": "VALENCIA",
+    "wikiNameEN": "Valencia Basket"
+  },
+  {
+    "code": "VIR",
+    "name": "Virtus Bologna",
+    "abbreviatedName": "Virtus",
+    "tvCode": "VIR",
+    "countryCode": "ITA",
+    "wikiName": "Virtus Pallacanestro Bologna|Virtus Bologna",
+    "wikiShort": "VBO",
+    "city": "BOLOGNA",
+    "wikiNameEN": "Virtus Bologna|Virtus Segafredo Bologna"
+  },
+  {
+    "code": "ZAL",
+    "name": "Zalgiris Kaunas",
+    "abbreviatedName": "Zalgiris",
+    "tvCode": "ZAL",
+    "countryCode": "LTU",
+    "wikiName": "BC Žalgiris|Žalgiris",
+    "wikiShort": "ZAL",
+    "city": "KAUNAS",
+    "wikiNameEN": "BC Žalgiris|Žalgiris"
+  }
+]

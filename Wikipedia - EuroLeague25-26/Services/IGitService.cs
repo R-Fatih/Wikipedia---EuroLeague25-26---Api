@@ -1,4 +1,4 @@
-﻿using Wikipedia___EuroLeague25_26.Entities;
+using Wikipedia___EuroLeague25_26.Shared.Entities;
 
 namespace Wikipedia___EuroLeague25_26.Services
 {
@@ -6,6 +6,5 @@ namespace Wikipedia___EuroLeague25_26.Services
     {
         Task<List<WikiTeam>> GetTeams();
         Task<List<WikiVenue>> GetVenues();
-
     }
 }

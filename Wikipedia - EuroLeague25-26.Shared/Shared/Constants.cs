@@ -1,4 +1,4 @@
-﻿namespace Wikipedia___EuroLeague25_26.Shared
+namespace Wikipedia___EuroLeague25_26.Shared.Shared
 {
     public static class Constants
     {

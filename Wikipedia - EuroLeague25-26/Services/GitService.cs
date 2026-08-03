@@ -1,5 +1,5 @@
-﻿using Wikipedia___EuroLeague25_26.Entities;
-using Wikipedia___EuroLeague25_26.Shared;
+using Wikipedia___EuroLeague25_26.Shared.Entities;
+using Wikipedia___EuroLeague25_26.Shared.Shared;
 
 namespace Wikipedia___EuroLeague25_26.Services
 {
@@ -14,12 +14,12 @@ namespace Wikipedia___EuroLeague25_26.Services
 
         public async Task<List<WikiTeam>> GetTeams()
         {
-            return await _httpClient.GetFromJsonAsync<List<WikiTeam>>(Constants.GitUrls.Teams);
+            return await _httpClient.GetFromJsonAsync<List<WikiTeam>>(Constants.GitUrls.Teams) ?? new List<WikiTeam>();
         }
 
-        public async  Task<List<WikiVenue>> GetVenues()
+        public async Task<List<WikiVenue>> GetVenues()
         {
-            return await _httpClient.GetFromJsonAsync<List<WikiVenue>>(Constants.GitUrls.Venues);
+            return await _httpClient.GetFromJsonAsync<List<WikiVenue>>(Constants.GitUrls.Venues) ?? new List<WikiVenue>();
         }
     }
 }
